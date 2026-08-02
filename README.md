@@ -17,6 +17,7 @@ Fork Rekmod with changes for the multiplayer games
 - fixed startBias for Vietnam, Armenia, Aztecs, Israel, Iroqez, Canada, Ukraine, Finland, Hitties, Sweden
 - Disabled belief "Just war"
 - Maritime city-states: `Start bias [Coast]` on CityStateType (requires Unciv ≥4.21.4 / #15271)
+- Great Person points accumulate per city (ModOptions; requires Unciv with https://github.com/yairm210/Unciv/pull/15245)
 
 #### Building Changes
 - Hanse 25% -> 10%

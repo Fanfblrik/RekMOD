@@ -16,7 +16,8 @@
     "uniques":
             [
                 "Allow raze capital",
-                "Allow raze holy city"
+                "Allow raze holy city",
+                "Great Person points accumulate per city"
             ],
     "isBaseRuleset": true
 }
