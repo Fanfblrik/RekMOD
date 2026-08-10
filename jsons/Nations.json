@@ -2378,7 +2378,7 @@
         "innerColor": [18,84,30],
         "uniqueName": "Millets",
         "uniques": [
-            "Gain [ceil([XP required for next promotion] / 3)] [Faith] <upon being promoted>"
+            "Gain [ceil ([XP required for next promotion] / 3)] [Faith] <upon being promoted>"
         ],
         "cities": [
             "Istanbul","Edirne","Ankara","Bursa","Konya","Samsun","Gaziantep","Diyabakir","Izmir","Kayseri","Malatya",
