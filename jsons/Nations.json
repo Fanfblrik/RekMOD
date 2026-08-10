@@ -1065,7 +1065,11 @@
         "outerColor": [3, 16, 230],
         "innerColor": [255, 148, 10],
         "uniqueName": "Holy Roman Empire",
-        "uniques": ["[+1 Faith] from every [Farm]"],
+        "uniques": [
+            "[+1 Faith] from every [Farm]",
+            "[-25]% Movement cost on roads in [Friendly Land] tiles",
+            "[-25]% Movement cost on roads in [Unowned] tiles"
+        ],
         "cities": [
             "Aachen","Cologne","Duisburg","Metz","Regensburg","Luxembourg","Strasbourg","Nuremberg","Ulm","Fulda",
             "Rheims","Verdun","Mainz","Worms","Lubeck","Brandenburg","Heidelberg","Tongres","Betuwe","Tieling",
