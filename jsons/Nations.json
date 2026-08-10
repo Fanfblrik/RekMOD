@@ -2676,8 +2676,8 @@
         "uniques": [
             "[+10]% Strength <for [Military] units> <vs [Wounded] units>",
             "[+25]% [Culture] [in all cities] <during a Golden Age>",
-            "Instantly gain [150] [Golden Age points] <(modified by game speed)> <upon conquering a city>"
-            //need new uniq for liberating cities too
+            "Instantly gain [150] [Golden Age points] <(modified by game speed)> <upon conquering a city>",
+            "Instantly gain [150] [Golden Age points] <(modified by game speed)> <upon liberating a city>"
         ],
         "cities": [
             "Bucharest","Craiova","Iasi","Constanta","Botosani","Braila","Ploiesti","Galati","Bacau","Pitesti",
