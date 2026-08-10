@@ -42,13 +42,7 @@
         ],
         "cost": 48
     },
-    //TODO: for Maurya needs new uniq for new UU instead of Fast Worker
-    //Ashoka’s Envoy - UU (new!)
-    //Replaces the Missionary
-    //5 base movement (vs. 4)
-    //Ignores terrain cost
-    //Awards 1 Science, Culture, Gold, and Faith per Citizen converted to a religion upon spreading one
-    //Fully converting a city to a religion awards an additional 4 of these yields
+    // Religious / civilian
     {
         "name": "Settler",
         "unitType": "Civilian",
@@ -3284,6 +3278,30 @@
             "Only available <when religion is enabled>"
         ],
         "movement": 4,
+        "religiousStrength": 1000
+    },
+    {
+        "name": "Ashoka's Envoy",
+        "replaces": "Missionary",
+        "uniqueTo": "Maurya",
+        "unitType": "Civilian",
+        "cost": 100,
+        "uniques": [
+            "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed>",
+            "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+            "Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Unbuildable",
+            "Religious Unit",
+            "Only available <when religion is enabled>",
+            "Ignores terrain cost",
+            "When spreading religion to a city, gain [1] times the amount of followers of other religions as [Science]",
+            "When spreading religion to a city, gain [1] times the amount of followers of other religions as [Culture]",
+            "When spreading religion to a city, gain [1] times the amount of followers of other religions as [Gold]",
+            "When spreading religion to a city, gain [1] times the amount of followers of other religions as [Faith]",
+            "When spreading religion converts the city's majority religion, gain [+4 Science, +4 Culture, +4 Gold, +4 Faith]"
+        ],
+        "movement": 5,
         "religiousStrength": 1000
     },
     {
