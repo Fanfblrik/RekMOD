@@ -3590,7 +3590,7 @@
         "maintenance": 5,
         "hurryCostModifier": 0,
         "requiredTech": "Radar",
-        "uniques": ["Can instantly move to [{your} {City center}] tiles up to [99] tiles away <in [{your} {City center}] tiles> <for all movement>"]
+        "uniques": ["Can instantly move to [{your} {City center}] tiles up to [99] tiles away <in [{your} {City center}] tiles> <for all movement> <named [Airlift]>"]
     },
     {
         "name": "CN Tower",
