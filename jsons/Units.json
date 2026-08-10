@@ -3108,6 +3108,24 @@
         "movement": 4
     },
     {
+        "name": "Merchant of Venice",
+        "replaces": "Great Merchant",
+        "uniqueTo": "Venice",
+        "unitType": "Civilian",
+        "uniques": [
+            "Can undertake a trade mission with City-State, giving a large sum of gold and [60] Influence",
+            "[+100]% Gold from Great Merchant trade missions",
+            "Can annex or puppet a City-State <by consuming this unit>",
+            "Can instantly construct a [Customs house] improvement <by consuming this unit>",
+            "[+2] Movement <in [Water] tiles>",
+            "Is part of Great Person group [Merchant]",
+            "Great Person - [Gold]",
+            "Unbuildable",
+            "Uncapturable"
+        ],
+        "movement": 4
+    },
+    {
         "name": "Great Engineer",
         "unitType": "Civilian",
         "uniques": [
