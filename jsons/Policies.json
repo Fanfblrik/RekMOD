@@ -456,7 +456,23 @@
             {
                 "name": "Scholasticism",
                 "uniques": [
-                    "Allied City-States provide [Science] equal to [25]% of what they produce for themselves",
+                    // LekMOD (Patronage2_Scholasticism): flat Science by era; Friend and Ally exclusive
+                    // Friend per CS: Classical..Information = 1..7
+                    "[+1 Science] from every [Friend] City-State <starting from the [Classical era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Medieval era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Renaissance era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Industrial era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Modern era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Atomic era]>",
+                    "[+1 Science] from every [Friend] City-State <starting from the [Information era]>",
+                    // Ally per CS: 1/3/6/10/15/21/28 (triangular increments)
+                    "[+1 Science] from every [Ally] City-State <starting from the [Classical era]>",
+                    "[+2 Science] from every [Ally] City-State <starting from the [Medieval era]>",
+                    "[+3 Science] from every [Ally] City-State <starting from the [Renaissance era]>",
+                    "[+4 Science] from every [Ally] City-State <starting from the [Industrial era]>",
+                    "[+5 Science] from every [Ally] City-State <starting from the [Modern era]>",
+                    "[+6 Science] from every [Ally] City-State <starting from the [Atomic era]>",
+                    "[+7 Science] from every [Ally] City-State <starting from the [Information era]>",
                     "Provides [1] [Policies]"
                 ],
                 "requires": ["Merchant Confederacy"],
